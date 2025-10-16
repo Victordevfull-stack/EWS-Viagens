@@ -3,12 +3,12 @@ body{
 }
 
 .navbar{
-    background-color: #e15f41;
+    background-color: #5279ee;
 }
 
 #cabecalho .nav .nav-link.active{
     background-color: #fff;
-    color: #e15f41;
+    color: #5279ee;
 }
 
 #cabecalho .nav .nav-link, .navbar-brand, .navbar-brand:hover, .nav-cardapio .nav-link.active:hover{
@@ -37,7 +37,7 @@ body{
 }
 
 .section-title span, .text-colored{
-    color: #e15f41;    
+    color: #5279ee;    
 }
 
 #sobre-o-restaurante{
@@ -45,12 +45,12 @@ body{
 }
 
 .nav-cardapio .nav-link.active,#fale-conosco button{
-    background-color: #e15f41;
+    background-color: #5279ee;
     color: #fff;
 }
 
 .nav-cardapio .nav-link:hover{
-    color: #b43b1f;
+    color: #3a68f0;
 }
 
 .social-links li{
